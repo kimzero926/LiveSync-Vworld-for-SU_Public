@@ -12,15 +12,15 @@
                   "msg":  "LiveSync Vworld 가 Windows 단독 실행판(프로그램 + 스케치업·라이노 연결 플러그인)으로 바뀌어 이 라이노판은 더 쓸 수 없습니다. 개발자에게 단독판 설치 파일을 요청해 설치하세요(라이노 7·8 에 연결 플러그인 VWorldLink 가 함께 들어갑니다). 설치한 뒤에는 이 라이노판을 지워도 됩니다."
               },
     "standalone":  {
-                       "min":  "4.4.1",
-                       "latest":  "4.4.1",
-                       "date":  "2026-12-02",
-                       "msg":  "보안 강화 · 지난 작업 기록 정리",
+                       "min":  "4.5.0",
+                       "latest":  "4.5.0",
+                       "date":  "2026-12-04",
+                       "msg":  "렌더 품질 개선(입면 · 주변 건물 · 땅 · 해 방향) · 병렬 렌더(여러 뷰 동시) · 원경 디테일 자동 보정",
                        "pkg":  {
-                                   "url":  "https://github.com/kimzero926/LiveSync-Vworld-for-SU_Public/releases/download/standalone-v4.4.1/lsv-4.4.1.bin",
-                                   "size":  71715872,
-                                   "sha256":  "4f7c3c3a651f65152f28628caf3c735ce862cc843fc70a4a8fad35d8cddf5f79",
-                                   "sig":  "yPmeGUjJgvs5Y5iRz90QS2uzRIuF4b1WAZlZRcz+YVAc5isOM3BUfJFbFS/PAi6icLWL8CNhGCguywjH59q50A=="
+                                   "url":  "https://github.com/kimzero926/LiveSync-Vworld-for-SU_Public/releases/download/standalone-v4.5.0/lsv-4.5.0.bin",
+                                   "size":  71840800,
+                                   "sha256":  "44e62cd6ef1cbfc51dc9414fd65353ac4e97fd99ffc227159ece21c4bf05dabb",
+                                   "sig":  "57+GWoe71SCCLRRBTuzk+PjogTXneZzImqHlSofyBlRI6lYA2Afqda9clPKYv9PFSGVMwTCRjNUhfCPJSYkAew=="
                                }
                    }
 }
