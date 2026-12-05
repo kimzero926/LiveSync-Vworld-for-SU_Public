@@ -12,15 +12,15 @@
                   "msg":  "LiveSync Vworld 가 Windows 단독 실행판(프로그램 + 스케치업·라이노 연결 플러그인)으로 바뀌어 이 라이노판은 더 쓸 수 없습니다. 개발자에게 단독판 설치 파일을 요청해 설치하세요(라이노 7·8 에 연결 플러그인 VWorldLink 가 함께 들어갑니다). 설치한 뒤에는 이 라이노판을 지워도 됩니다."
               },
     "standalone":  {
-                       "min":  "4.6.0",
-                       "latest":  "4.6.0",
-                       "date":  "2026-12-04",
-                       "msg":  "에이전트 모드 · 에디토리얼 뷰(배포판에서도 — 말로 뷰 찾기 · 렌더 · 스튜디오)",
+                       "min":  "4.7.0",
+                       "latest":  "4.7.0",
+                       "date":  "2026-12-05",
+                       "msg":  "스튜디오 그림 복사 · 저장 · 저장한 곳 열기 · 사이드바 모양 · 렌더 품질(지도 바닥 · 입면 재료)",
                        "pkg":  {
-                                   "url":  "https://github.com/kimzero926/LiveSync-Vworld-for-SU_Public/releases/download/standalone-v4.6.0/lsv-4.6.0.bin",
-                                   "size":  71842848,
-                                   "sha256":  "83868e5930b4ce1d2a7aa7534941c5a506fc8979b3819d6399e217d4cff4e22f",
-                                   "sig":  "o7s7KwW47CJF8RZSK2JbLC2vFmj2Nl98z33ujpPPSkvzxMObLKe2SHt5PqgU4eNojFz2tVm0UzfUe96Sb/4lrA=="
+                                   "url":  "https://github.com/kimzero926/LiveSync-Vworld-for-SU_Public/releases/download/standalone-v4.7.0/lsv-4.7.0.bin",
+                                   "size":  71865888,
+                                   "sha256":  "76722f65140d90694d3cc6f41f3c7298ed38130f25d2b8501b94b14865f97e63",
+                                   "sig":  "FboYhRA/7FX4FVRXXrwag1flnppx/PjJFviFXQfVjyQqP8Ov+ltYASsAAHsT3apGGKDAlfjw1I9VK/bEn+hmAg=="
                                }
                    }
 }
