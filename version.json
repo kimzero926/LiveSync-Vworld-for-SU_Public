@@ -12,15 +12,15 @@
                   "msg":  "LiveSync Vworld 가 Windows 단독 실행판(프로그램 + 스케치업·라이노 연결 플러그인)으로 바뀌어 이 라이노판은 더 쓸 수 없습니다. 개발자에게 단독판 설치 파일을 요청해 설치하세요(라이노 7·8 에 연결 플러그인 VWorldLink 가 함께 들어갑니다). 설치한 뒤에는 이 라이노판을 지워도 됩니다."
               },
     "standalone":  {
-                       "min":  "5.0.1",
-                       "latest":  "5.0.1",
+                       "min":  "5.0.2",
+                       "latest":  "5.0.2",
                        "date":  "2026-12-07",
-                       "msg":  "에이전트에서 모델 · 추론 강도 고르기 · Gemini/ChatGPT 계정으로 에이전트 · 법령 조회 연결 개선",
+                       "msg":  "법령 조회 연결 고침(Claude · Gemini)",
                        "pkg":  {
-                                   "url":  "https://github.com/kimzero926/LiveSync-Vworld-for-SU_Public/releases/download/standalone-v5.0.1/lsv-5.0.1.bin",
-                                   "size":  72058400,
-                                   "sha256":  "d773bdc1cccd891d899327d10a3393b51c3d4b162e016ef8e08c5adaf01e8201",
-                                   "sig":  "YkJNl5VNTpHaCAUxq9ahxJ1dimdVhQMwucVspSrG+sBzmTx6Mqor+MOOIAZQjDKWw6f1x5LdIlO1oOh6Wgo3eQ=="
+                                   "url":  "https://github.com/kimzero926/LiveSync-Vworld-for-SU_Public/releases/download/standalone-v5.0.2/lsv-5.0.2.bin",
+                                   "size":  72059936,
+                                   "sha256":  "85954d52001ac2a668a978d64429cd07a98288b7ed096a0b8c4d91fd4d23050f",
+                                   "sig":  "0D0kWNMOkGVwBj20v9jdWnlYnE9z1pqjRukrDOGliW6Jl/xJNJYNOVbP2zHL+RB2QhMmhLCNJ1vQMij07QvktA=="
                                }
                    }
 }
