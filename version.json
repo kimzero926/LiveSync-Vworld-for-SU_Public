@@ -12,15 +12,15 @@
                   "msg":  "LiveSync Vworld 가 Windows 단독 실행판(프로그램 + 스케치업·라이노 연결 플러그인)으로 바뀌어 이 라이노판은 더 쓸 수 없습니다. 개발자에게 단독판 설치 파일을 요청해 설치하세요(라이노 7·8 에 연결 플러그인 VWorldLink 가 함께 들어갑니다). 설치한 뒤에는 이 라이노판을 지워도 됩니다."
               },
     "standalone":  {
-                       "min":  "5.0.3",
-                       "latest":  "5.0.3",
+                       "min":  "5.0.4",
+                       "latest":  "5.0.4",
                        "date":  "2026-12-07",
-                       "msg":  "현황모델 스텝형 개선(라이노 · 스케치업)",
+                       "msg":  "도엽 현황모델 고침 · 1:1,000 도엽 · 스텝형 개선",
                        "pkg":  {
-                                   "url":  "https://github.com/kimzero926/LiveSync-Vworld-for-SU_Public/releases/download/standalone-v5.0.3/lsv-5.0.3.bin",
-                                   "size":  72082976,
-                                   "sha256":  "d1fcfe1c11c584df29664759dfa441ff6d8926c7e6bf5188786c72b79eb5cd76",
-                                   "sig":  "EEgBv1CQrF2crt+AF370kwpG4Sd8m90e61zPl33kVTDV152XwrDOfMxvK6f/zs7NPUoMr0P7yJvwoWkRYnXxaw=="
+                                   "url":  "https://github.com/kimzero926/LiveSync-Vworld-for-SU_Public/releases/download/standalone-v5.0.4/lsv-5.0.4.bin",
+                                   "size":  72089632,
+                                   "sha256":  "45d66527340e02e06c60a08ccd1ea51be1f85b8dad6b3a27c34f4c785a384eb4",
+                                   "sig":  "z/n3bFkZgB+bsIHp+sxbT1LwLWwtLEzgglXSPkxWeClMK9Mz+oqcg08KpsXjQVp2SPRT9mie3HUvXz7ZoZpHOQ=="
                                }
                    }
 }
